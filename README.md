@@ -32,6 +32,3 @@ To test whether headline-level financial news sentiment explains stock price mov
 
 ## Files
 - `sentiment_finbert_analysis.ipynb` – Main analysis notebook
-
-## Author
-Vikas Arjun Pragada
